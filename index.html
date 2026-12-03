@@ -72,37 +72,7 @@
             <!-- ANCHOR LINKS (INTERNAL PAGE JUMP) -->
             <div class="hero-cta-row">
                 <a href="#chapters-section" class="btn-primary-cream" data-en="Explore Chapters ↓" data-bm="Terokai Bab ↓">Explore Chapters ↓</a>
-                <a href="#quick-thumbnails" class="btn-secondary-blue" data-en="Photo Thumbnails ↓" data-bm="Gambar Mini ↓">Photo Thumbnails ↓</a>
-            </div>
-
-            <!-- THUMBNAIL LINKS (CLICKABLE SMALL IMAGES) -->
-            <div id="quick-thumbnails" class="thumbnail-showcase-box">
-                <span class="thumb-kicker" data-en="✦ THUMBNAIL LINKS (CLICK IMAGE TO OPEN)" data-bm="✦ PAUTAN GAMBAR MINI (KLIK GAMBAR UNTUK BUKA)">✦ THUMBNAIL LINKS (CLICK IMAGE TO OPEN)</span>
-                <div class="thumbnail-link-row">
-                    <!-- Thumbnail 1: Opens full tiya.jpg in new tab -->
-                    <a href="images/tiya.jpg" target="_blank" rel="noopener noreferrer" class="thumb-link-item" title="Click to view full photo">
-                        <img src="images/tiya.jpg" alt="Nur Fatiha Full Photo" class="thumb-img">
-                        <span data-en="Full Photo ↗" data-bm="Foto Penuh ↗">Full Photo ↗</span>
-                    </a>
-
-                    <!-- Thumbnail 2: Opens About Me -->
-                    <a href="about.html" class="thumb-link-item" title="Go to About Me">
-                        <img src="images/tiya.jpg" alt="About Me Thumbnail" class="thumb-img">
-                        <span data-en="About Me →" data-bm="Tentang Saya →">About Me →</span>
-                    </a>
-
-                    <!-- Thumbnail 3: Opens Education -->
-                    <a href="education.html" class="thumb-link-item" title="Go to Education">
-                        <img src="images/tiya.jpg" alt="Education Thumbnail" class="thumb-img">
-                        <span data-en="Education →" data-bm="Pendidikan →">Education →</span>
-                    </a>
-
-                    <!-- Thumbnail 4: Opens Gallery -->
-                    <a href="gallery.html" class="thumb-link-item" title="Go to Gallery">
-                        <img src="images/tiya.jpg" alt="Gallery Thumbnail" class="thumb-img">
-                        <span data-en="Gallery →" data-bm="Galeri →">Gallery →</span>
-                    </a>
-                </div>
+                <a href="gallery.html" class="btn-secondary-blue" data-en="View Gallery →" data-bm="Lihat Galeri →">View Gallery →</a>
             </div>
         </div>
 
@@ -305,7 +275,7 @@
                 card.style.transform = `rotateX(${(-y / 18).toFixed(2)}deg) rotateY(${(x / 18).toFixed(2)}deg)`;
             });
             card.addEventListener('mouseleave', () => {
-                card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                card.style.transform = 'rotateY(0deg) rotateX(0deg)';
             });
         }
 
